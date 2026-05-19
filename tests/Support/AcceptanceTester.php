@@ -35,12 +35,13 @@ class AcceptanceTester extends \Codeception\Actor
     }
 
     /**
-     * @Then I should see :sponsor as a :level sponsor
+     * @Then I should see :partner as a :level partner
      */
-    public function iShouldSeeAsASponsor($sponsor, $level)
+    public function iShouldSeeAsAPartner($partner, $level)
     {
-        $this->see($sponsor);
-        $this->see($level);
+        $this->see($level, 'h3');
+        $this->see($partner);
+        $this->see($partner, "//h3[contains(text(), '" . $level . "')]/ancestor::div[1]");
     }
 
 }

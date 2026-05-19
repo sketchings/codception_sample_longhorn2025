@@ -2,13 +2,13 @@ namespace: Tests
 support_namespace: Support
 # suite config
 suites:
-    acceptance:
+    Acceptance:
         actor: AcceptanceTester
         path: .
         modules:
             enabled:
                 - PhpBrowser:
-                      url: https://longhornphp.com
+                      url: https://phptek.io
 
         # add Codeception\Step\Retry trait to AcceptanceTester to enable retries
         step_decorators:

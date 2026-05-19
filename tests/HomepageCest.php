@@ -6,9 +6,9 @@ use Tests\Support\AcceptanceTester;
 
 class HomepageCest
 {
-    public function verifyDate2025(AcceptanceTester $I)
+    public function verifyDate2026(AcceptanceTester $I)
     {
         $I->amOnPage('/');
-        $I->see('October 23-25, 2025');
+        $I->see('May 19th - 21st, 2026');
     }
 }
