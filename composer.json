@@ -2,6 +2,6 @@
     "require-dev": {
         "codeception/codeception": "^5.3",
         "codeception/module-webdriver": "*",
-        "codeception/module-phpbrowser": "^3.0"
+        "codeception/module-phpbrowser": "^4.0"
     }
 }
